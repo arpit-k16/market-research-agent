@@ -1,0 +1,8 @@
+# Python 3.12 recommended (matches the Streamlit Cloud deployment)
+streamlit>=1.40
+pandas>=2.0
+requests>=2.31
+ddgs>=9.0
+pypdfium2>=4.30
+python-dotenv>=1.0
+pytest>=8.0
